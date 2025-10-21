@@ -1,0 +1,19 @@
+name: dl_env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - ultralytics
+  - pillow
+  - tqdm
+  - opencv-python
+  - matplotlib
+  - seaborn
+  - pandas
+  - numpy
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - torchaudio
